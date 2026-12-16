@@ -1,0 +1,1 @@
+import{g as e}from"./BoPjAEPo.js";function t(){return e().me?.workspace?.name??``}export{t};

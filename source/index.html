@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0E1519" />
+    <!-- Private demo: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Launchpad · Freedom Portal (demo)</title>
+    <script>
+      // Apply the saved theme before first paint so there is no flash.
+      try {
+        var q = new URLSearchParams(location.search).get("theme");
+        if (q === "light" || q === "dark") localStorage.setItem("lp-theme", q);
+        var t = localStorage.getItem("lp-theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <script type="module" src="./main.tsx"></script>
+  </head>
+  <body>
+    <div id="root"><div role="status" aria-busy="true" style="display:grid;min-height:100dvh;place-items:center;color:var(--lp-ink-3);font-size:14px">Loading Launchpad…</div></div>
+  </body>
+</html>

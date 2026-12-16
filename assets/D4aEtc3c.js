@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./DyZJNswf.js";var n=e(t(),1),r=()=>typeof matchMedia==`function`;function i(e){return(0,n.useSyncExternalStore)(t=>{if(!r())return()=>{};let n=matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},()=>r()&&matchMedia(e).matches,()=>!1)}export{i as t};

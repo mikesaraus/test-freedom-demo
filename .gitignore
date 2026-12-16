@@ -1,0 +1,7 @@
+.DS_Store
+# Recording tools: they describe the portal's server and database, and this repo is public.
+source/capture.sh
+source/harness.mts
+source/seed.mts
+source/record.mjs
+source/prepare.mjs

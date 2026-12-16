@@ -1,0 +1,1 @@
+function e(e){try{let t=new URL(e);return t.searchParams.set(`lp_preview`,`1`),t.toString()}catch{return e}}export{e as t};
