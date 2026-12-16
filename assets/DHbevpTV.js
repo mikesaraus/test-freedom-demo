@@ -1,0 +1,1 @@
+import{X as e,Z as t}from"./BoPjAEPo.js";import{t as n}from"./BHNrwbUf.js";function r(){return t({queryKey:n,queryFn:()=>e(`/api/credits`),refetchOnWindowFocus:!0})}export{r as t};

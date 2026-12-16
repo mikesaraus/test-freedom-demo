@@ -1,0 +1,1 @@
+var e=`I may earn a commission if you buy through my link, at no extra cost to you.`,t=`Last click, 60-day window. Credit is locked in once they sign up, even if cookies are cleared.`;export{t as n,e as t};

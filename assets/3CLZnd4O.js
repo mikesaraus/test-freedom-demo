@@ -1,0 +1,1 @@
+var e={offerType:[`affiliate`],template:[`bridge`],path:[`affiliate`,`both`],sequenceGoal:[`Promote my affiliate offer`],pageType:[`Bridge page`]},t=(t,n)=>e[t].includes(n);function n(e,n,r,i){return n.filter(n=>r||n===i||!t(e,n))}export{n as t};

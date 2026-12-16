@@ -1,0 +1,1 @@
+function e(e){return e.isAffiliate?e.affiliateTermsCurrent?`joined`:`needs-terms`:`not-joined`}function t(t,n){if(!n)return null;let r=e(t);return r===`needs-terms`?`terms`:r===`not-joined`&&!t.affiliateInviteDismissed?`invite`:null}function n(t,n,r){return r&&(t===`affiliate`||t===`both`)&&e(n)!==`joined`}export{t as n,n as r,e as t};

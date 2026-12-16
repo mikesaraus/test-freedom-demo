@@ -1,0 +1,1 @@
+import{X as e,Z as t}from"./BoPjAEPo.js";var n=[`dashboard`];function r(){return t({queryKey:n,queryFn:()=>e(`/api/dashboard`),refetchOnWindowFocus:!0})}export{r as t};
